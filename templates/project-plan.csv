@@ -1,0 +1,18 @@
+Week,Phase,Activity,Owner,Depends on,User impact,Status
+1,Initiation,Kick-off and scope confirmation,MSP + Client,,None,Not started
+1,Initiation,Review AVD host pools VM sizes disks FSLogix and OneDrive configuration,MSP,Kick-off,None,Not started
+1,Initiation,Agree pilot users maintenance windows and session time limits,Client,Kick-off,None,Not started
+1,Profile modernisation,Back up redirected folders on the file server,MSP,Review,None,Not started
+1,Profile modernisation,Set Folder Redirection policy removal to redirect back locally,MSP,Backup,None,Not started
+1,Profile modernisation,Pilot Folder Redirection removal and OneDrive KFM with 2 users,MSP + Client,GPO change,Pilot users sign out and in,Not started
+2,Profile modernisation,Roll out KFM to all users and unlink Folder Redirection GPO,MSP,Pilot sign-off,Sign out and in; first OneDrive upload,Not started
+2,Profile modernisation,End-user support for OneDrive sync questions,MSP,Roll-out,Questions about sync icons,Not started
+2,Image,Build Windows 11 multi-session golden image with apps agents FSLogix,MSP,App media from client,None,Not started
+2,Image,Capture image to Azure Compute Gallery,MSP,Image build,None,Not started
+3,Host pool,Create Windows 11 host pool and session hosts; Premium SSD,MSP,Gallery image,None,Not started
+3,Host pool,Create new profile share and configure FSLogix and session limits,MSP,Host pool,None,Not started
+3,Pilot,Assign app group to pilot users and run UAT,MSP + Client,FSLogix,Pilot users use new desktop,Not started
+4,Cut-over,Fix UAT findings,MSP,UAT,None,Not started
+4,Cut-over,Assign app group to all users and drain Windows 10 hosts,MSP,UAT sign-off,All users on new desktop,Not started
+5,Hypercare,Monitor sign-ins FSLogix logs and tickets,MSP,Cut-over,None,Not started
+5,Close-out,Delete Windows 10 hosts and app groups; documentation,MSP,Hypercare end,None,Not started
