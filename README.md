@@ -2,6 +2,21 @@
 
 > **Use this when:** an existing pooled AVD environment on Windows 10 multi-session has to move to Windows 11 multi-session, users have profile or sign-in problems (FSLogix attach failures, Outlook freezing, Office asking to sign in again), and legacy Folder Redirection should be replaced by OneDrive Known Folder Move.
 > **Platforms:** Azure Virtual Desktop, Windows 11 Enterprise multi-session, FSLogix, Azure Files (AD DS authentication), Azure Compute Gallery, OneDrive, Group Policy · **Effort:** ~50–65 h over 4–5 weeks · **Risk:** Medium (profiles and sign-in)
+>
+> **Try it:** [Interactive simulation: AVD Windows 11 rebuild](https://anujxkumar.github.io/avd.html), practise the console steps in a safe, modelled environment.
+
+**At a glance**
+
+```mermaid
+flowchart LR
+  A["Windows 11 multi-session<br/>golden image"] --> B["Capture to<br/>Compute Gallery"]
+  B --> C["New session hosts<br/>in host pool"]
+  C --> D["FSLogix profile containers<br/>on Azure Files"]
+  C --> E["OneDrive Known Folder<br/>Move replaces redirection"]
+  D --> F["Users sign in"]
+  E --> F
+  F --> G["Drain and remove<br/>Windows 10 hosts"]
+```
 
 ## Contents
 - [Repository contents](#repository-contents)
