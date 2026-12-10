@@ -5,6 +5,13 @@
 >
 > **Try it:** [Interactive simulation: AVD Windows 11 rebuild](https://anujxkumar.github.io/avd.html), practise the console steps in a safe, modelled environment.
 
+> [!NOTE]
+> **In plain words:** Azure Virtual Desktop gives people a Windows desktop that runs in Microsoft's cloud and opens from any computer. This guide moves such a setup from Windows 10 to Windows 11, fixes the classic "my profile didn't load" and "Outlook keeps freezing" problems with FSLogix (which keeps each person's settings in one portable container), and replaces old folder redirection with OneDrive.
+>
+> **Who it helps:** Teams that run a shared cloud desktop for remote staff or thin clients.  
+> **What you end up with:** Users on fresh Windows 11 desktops with fast, reliable profiles, files syncing through OneDrive, and the old Windows 10 machines deleted.  
+> **Real-world size:** About 50–65 hours of work over 4–5 weeks.
+
 **At a glance**
 
 ```mermaid
