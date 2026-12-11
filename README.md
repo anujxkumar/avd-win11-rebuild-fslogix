@@ -25,6 +25,12 @@ flowchart LR
   F --> G["Drain and remove<br/>Windows 10 hosts"]
 ```
 
+## See it in action
+
+[![Azure Virtual Desktop Windows 11 rebuild simulation](https://anujxkumar.github.io/assets/shot-avd-brief.jpg)](https://anujxkumar.github.io/avd.html)
+
+*Azure Virtual Desktop Windows 11 rebuild simulation. The simulation uses a fictional company (Contoso) and runs in your browser. [Try it yourself](https://anujxkumar.github.io/avd.html) (free, no sign-up).*
+
 ## Contents
 - [Repository contents](#repository-contents)
 - [1. Overview & scope](#1-overview--scope)
@@ -214,6 +220,16 @@ If a user's new container misses Desktop shortcuts or files that were never in O
 - [ ] Golden image version, FSLogix version and app list recorded
 - [ ] Session limit and FSLogix GPOs documented
 - [ ] Monthly image patching handed to operations ([`docs/golden-image-patching.md`](docs/golden-image-patching.md))
+
+## Symptoms and error messages this guide helps with
+
+If you searched for one of these, you're in the right place:
+
+- **Azure Virtual Desktop: "We couldn't connect because there are currently no available resources"**: No session host is available: drain mode, max sessions reached, hosts stopped, or agent unhealthy.
+- **Users get a temporary profile on AVD with FSLogix**: Share or NTFS permissions, Kerberos to Azure Files, or a locked VHDX.
+- **FSLogix "Access is denied" (`0x00000005`) creating the profile container**: The user lacks share-level RBAC or NTFS rights on the profile share.
+- **How to move AVD from Windows 10 to Windows 11 multi-session**: Golden image rebuild and side-by-side host pool approach.
+- **Folder Redirection to OneDrive Known Folder Move on AVD**: KFM settings and migration order.
 
 ## References
 **Microsoft Learn: FSLogix**
